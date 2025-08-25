@@ -1,0 +1,16 @@
+{
+  "name": "starter-eslint-prettier",
+  "version": "1.0.0",
+  "description": "Starter template with ESLint + Prettier for JavaScript projects",
+  "main": "index.js",
+  "scripts": {
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-prettier": "^5.0.0",
+    "prettier": "^3.0.0"
+  }
+}
